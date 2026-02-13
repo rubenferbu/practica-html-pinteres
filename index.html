@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinteres</title>
+</head>
+
+<body>
+    <!--Header: Cabecera pricipal-->
+    <header>
+        <!--Logotipo-->
+        <div class="logo">
+            <a href="/" aria-label="Ir pagina pricipal">
+                <h1>
+                     <img src="images/logo.png" alt="Logo de Pinteres - Pinteres">
+                </h1>
+            </a>
+        </div>
+        <!--Inicio-->
+        <div class="Inicio">
+            <a href="/" aria-label="Ir pagina pricipal">
+                <img src="*" alt="Una Casa" width="24" height="24">
+            </a>
+        </div>
+        <!--Esplorador-->
+        <div class="Exploraro">
+            <a href="/" aria-label="Ir a tableros">
+                <img src="*" alt="Una brujula" width="24" height="24">
+            </a>
+        </div>
+        <!--Tableros-->
+        <div class="Tableros">
+            <a href="/" aria-label="Ir a tableros">
+                <img src="*" alt="Un marco de cuadros" width="24" height="24">
+            </a>
+        </div>
+        <!--Crear-->
+        <div class="Crear">
+            <a href="/" aria-label="Ir a Crear">
+                <img src="*" alt="Sinbolo de crear" width="24" height="24">
+            </a>
+        </div>
+        <!--Actualizaciones-->
+        <div class="Actualizaciones">
+            <a href="/" aria-label="Ir a Actualizaciones">
+                <img src="*" alt="Campana" width="24" height="24">
+            </a>
+        </div>
+        <!--Mensajes-->
+        <div class="Mensajes">
+            <a href="/" aria-label="Ir a Mensajes">
+                <img src="*" alt="Icon Mensajes" width="24" height="24">
+            </a>
+        </div>
+        <!--Ajuste-->
+        <div class="Ajuste">
+            <a href="/" aria-label="Ir a Ajuste">
+                <img src="*" alt="Icon Ajuste" width="24" height="24">
+            </a>
+        </div>
+    </header>
+    <!--Elementos que estan pero no corresponde al cuerpo-->
+    <div>
+        <ul>
+            <!--Barra de Busqueda-->
+            <li>
+                <div class="search-bar">
+                    <from role="search" action="/buscar" method="GET">
+                        <input type="search" id="search-input" name="q" placeholder="Buscar" aria-label="Buscar"
+                            autocapitalize="off">
+                    </from>
+                </div>
+            </li>
+            <!--Icono del Usuario-->
+            <li>
+                <div class="icono-usucario">
+                    <a href="/" aria-label="Ir a Cuenta">
+                        <img src="*" alt="Imagen del usuario" width="24" height="24">
+                    </a>
+                </div>
+            </li>
+            <!--Menu despegable-->
+            <li>
+                <details>
+                    <summary>Más información</summary>
+                    <h2>Rubén</h2>
+                    <img src="*" alt="Foto" />
+                    <p>Cerrar Sesión</p>
+                </details>
+            </li>
+        </ul>
+    </div>
+    <div>
+        <!--NAV: Navegador Principal-->
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="/todos">Todos</a></li>
+                <li><a href="/anime">Anime</a></li>
+                <li><a href="/colorfull-wallpaper">Colorfull wallpaper</a></li>
+                <li><a href="/random">Random</a></li>
+                <li><a href="/mis-pines-guardados">Mis Pines guardados</a></li>
+                <li><a href="/frases">Frases</a></li>
+                <li><a href="/coches">Coches</a></li>
+                <li><a href="/deporte">Deporte</a></li>
+                <li><a href="/tatus">Tatus</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!--Contenido principal-->
+    <main>
+        <!--Sección de galeria de Imagenes-->
+        <section class="gallery" aria-label="Galeria de imágenes">
+            <!--Imagen-->
+            <article class="pin-card">
+                <a href="*" aria-label="Imágen">
+                    <img
+                        src="*"
+                        alt="description de la imágen"
+                        loading="lazy"
+                        width="236"
+                        height="354">
+                </a>
+            </article>
+            <!--Imagen-->
+            <article class="pin-card">
+                <a href="*" aria-label="Imágen">
+                    <img
+                        src="*"
+                        alt="description de la imágen"
+                        loading="lazy"
+                        width="236"
+                        height="354">
+                </a>
+            </article>
+            <!--Imagen-->
+            <article class="pin-card">
+                <a href="*" aria-label="Imágen">
+                    <img
+                        src="*"
+                        alt="description de la imágen"
+                        loading="lazy"
+                        width="236"
+                        height="354">
+                </a>
+            </article>
+            <!--Imagen-->
+            <article class="pin-card">
+                <a href="*" aria-label="Imágen">
+                    <img
+                        src="*"
+                        alt="description de la imágen"
+                        loading="lazy"
+                        width="236"
+                        height="354">
+                </a>
+            </article>
+            <!--Imagen-->
+            <article class="pin-card">
+                <a href="*" aria-label="Imágen">
+                    <img
+                        src="*"
+                        alt="description de la imágen"
+                        loading="lazy"
+                        width="236"
+                        height="354">
+                </a>
+            </article>
+            <!--Imagen-->
+            <article class="pin-card">
+                <a href="*" aria-label="Imágen">
+                    <img
+                        src="*"
+                        alt="description de la imágen"
+                        loading="lazy"
+                        width="236"
+                        height="354">
+                </a>
+            </article>
+        
+        </section>
+    </main>
+   <!-- Pie de página -->
+    <footer>
+      <ul>
+        <li><a href="#about">Acerca de</a></li>
+        <li><a href="#press">Pinteres</a></li>
+        <li><a href="#copyright">Derechos de autor</a></li>
+      </ul>
+    </footer>
+</body>
+
+</html>
